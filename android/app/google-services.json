@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "825650999953",
+    "project_id": "awesome-aea9c",
+    "storage_bucket": "awesome-aea9c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:825650999953:android:845387e937c02c121e0530",
+        "android_client_info": {
+          "package_name": "com.example.firestorage"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCL9n-hV_-MsC-Z2QhieH7BGZRikDM705I"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
